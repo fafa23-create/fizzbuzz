@@ -1,17 +1,21 @@
-package FizzBuzz;
+package fizzbuzz;
 
-public class FizzBuzz {
-    public static void printFizzBuzz() {
-        for (int i = 1; i <= 100; i++) {
-            if (i % 15 == 0) {
-                System.out.println("FizzBuzz");
-            } else if (i % 3 == 0) {
-                System.out.println("Fizz");
-            } else if (i % 5 == 0) {
-                System.out.println("Buzz");
-            } else {
-                System.out.println(i);
-            }
+public class FizzBuzz
+{
+    public static String convert( int n )
+    {
+        if (n % 15 == 0)
+        {
+            return "FizzBuzz";
         }
+        else if (n % 3 == 0)
+        {
+            return "Fizz";
+        }
+        else if (n % 5 == 0)
+        {
+            return "Buzz";
+        }
+        return String.valueOf(n);
     }
 }
