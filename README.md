@@ -16,5 +16,35 @@ src/
       └── FizzBuzz.java  # FizzBuzzの判定・出力処理クラス
 
 #　実行方法
-1. src/main/Main.javaをコンパイル・実行します。
-2. コンソールに `1` から `100` までの判定結果が出力されます。
+src/fizzbuzz内のフォルダをコンパイル後、実行します。
+
+※コマンド
+1.cd ~/XXX/java-practice             //java-practiceフォルダへ移動
+2.javac -d out src/fizzbuzz/*.java  //全ファイルをコンパイル
+3.java -cp out fizzbuzz.Main        //プログラムの実行
+
+#　実行結果
+コンソールに `1` から `100` までの判定結果が出力されます。
+
+※例：
+1
+2
+Fizz
+4
+Buzz
+Fizz
+7
+8
+Fizz
+Buzz
+11
+Fizz
+13
+14
+FizzBuzz
+
+#　動作環境
+25.0.5.1 LTS
+
+#　工夫した点
+・計算と出力を分けることでJUnitでのテストをやりやすくした
