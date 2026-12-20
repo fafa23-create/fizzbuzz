@@ -1,4 +1,4 @@
-package fizzbuzz; // 自動テスト用のプログラムで呼び出すため宣言
+package fizzbuzz;
 
 public class Main
 {
